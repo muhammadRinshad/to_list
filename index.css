@@ -1,0 +1,88 @@
+
+#bodydiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, #709ffc, #96e6a1, #c3cfe2); 
+    font-family: "Poppins", sans-serif;
+}
+#maindiv {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 30px 40px;
+    border-radius: 25px;
+    width: 370px;
+}
+h1 {
+    margin-bottom: 20px;
+    color: #2e3b32;
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+#tskdiv {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+#input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.6);
+    color: #2e3b32;
+    font-size: 17px;
+}
+button {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+}
+#addbutn {
+    background: linear-gradient(135deg, #56ab2f, #a8e063);
+}
+.edit_btn {
+    background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+}
+.dlt_btn {
+    background: linear-gradient(135deg, #fc5a54, #f8c6db);
+}
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 10px 14px;
+    margin-top: 10px;
+    border-radius: 15px;
+    gap: 3px;
+}
+.spaan {
+    color: #2e3b32;
+    flex: 1;
+    text-align: left;
+    margin-right: 10px;
+    font-size: 15px;
+}
+#addbutn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 4px 12px rgba(86, 171, 47, 0.4);
+}
+.edit_btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 4px 12px rgba(161, 140, 209, 0.4);
+}
+.dlt_btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 4px 12px rgba(255, 117, 140, 0.4);
+}
